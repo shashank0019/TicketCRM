@@ -118,7 +118,7 @@ DATABASE_URL="your-production-db-url" npx prisma migrate deploy
 
 ### 2. Deploy Backend (API Server)
 For hosting platforms like Render, Heroku, or Fly.io:
-- **Build Command**: `npm install && npm run build`
+- **Build Command**: `npm install --include=dev && npx prisma generate && npm run build`
 - **Start Command**: `npm start`
 - **Environment Variables**: Make sure to set `DATABASE_URL`, `JWT_SECRET`, and `NODE_ENV=production` inside your service configuration settings.
 
